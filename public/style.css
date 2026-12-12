@@ -312,6 +312,19 @@ tr:last-child td {
   .toolbar button {
     width: 100%;
   }
+  .github-corner {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  color: #172033;
+  opacity: 0.6;
+}
+
+.github-corner:hover,
+.github-corner:focus-visible {
+  opacity: 1;
+}
 
   table {
     min-width: 920px;
